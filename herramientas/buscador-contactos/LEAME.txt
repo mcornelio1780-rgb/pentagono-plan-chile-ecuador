@@ -1,0 +1,43 @@
+PENTÁGONO · BUSCADOR DE CONTACTOS PÚBLICOS DE EMPRESAS (CHILE Y ECUADOR)
+Versión 1.0 · 30 de noviembre de 2026
+
+QUÉ HACE
+Arma una lista de empresas (corredoras de seguros, estudios de abogados, inmobiliarias,
+administradoras de condominios, constructoras y gremios) con el correo, teléfono y
+dirección que ellas mismas publican. Guarda todo en archivos CSV que se abren con Excel.
+
+ANTES DE EMPEZAR (una sola vez)
+1. Instale Python 3 desde https://www.python.org/downloads/
+   En Windows marque la casilla "Add Python to PATH" al instalar.
+2. Abra pentagono_contactos.py con el Bloc de notas y en la línea CONTACTO escriba
+   un correo real del equipo. Los sitios lo ven y pueden pedir que no se les revise.
+3. Ponga los cuatro archivos en una misma carpeta.
+
+CÓMO USARLO
+Windows: doble clic en ejecutar_windows.bat
+Mac:     abra Terminal, arrastre ejecutar_mac.sh a la ventana y presione Enter.
+         (si dice "permiso denegado", escriba primero: chmod +x y arrastre el archivo)
+
+Opciones del menú:
+1. Revisar los sitios de semillas.csv  → crea contactos_web.csv
+2. Buscar oficinas en el mapa          → crea contactos_mapa_<ciudad>.csv y además
+   <...>_semillas.csv con las que tienen web, para pasarlas luego por la opción 1.
+3. Unir todos los CSV                  → crea base_final.csv sin repetidos.
+
+Para agregar sitios: abra semillas.csv con Excel o el Bloc de notas y agregue una fila
+por empresa: url, pais (CL o EC), ciudad, segmento, empresa, notas.
+
+USO RESPONSABLE (obligatorio)
+- El programa respeta robots.txt y espera 2 segundos entre páginas. No lo modifique.
+- Úselo solo para contactar EMPRESAS y profesionales, uno a uno y presentándose.
+- No use la base para envíos masivos ni para contactar a personas naturales.
+- Chile: Ley 19.628 de datos personales. Ecuador: Ley Orgánica de Protección de Datos
+  Personales. Si alguien pide que se borren sus datos, bórrelos el mismo día.
+- Los datos de OpenStreetMap son abiertos (licencia ODbL): cite "© colaboradores de
+  OpenStreetMap" si los muestra en algún material.
+
+SI ALGO FALLA
+- "No encontré Python": reinstale Python marcando "Add Python to PATH".
+- "No pude abrir …": el sitio está caído o bloquea programas; pruebe más tarde.
+- La opción 2 no responde: el servicio público de OpenStreetMap está ocupado;
+  espere 5 minutos y repita. Use el nombre oficial de la ciudad (con tildes).

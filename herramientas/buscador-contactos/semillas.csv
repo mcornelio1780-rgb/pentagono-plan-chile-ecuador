@@ -1,0 +1,11 @@
+url,pais,ciudad,segmento,empresa,notas
+https://www.cmfchile.cl,CL,Santiago,regulador,CMF,Registro de corredores y liquidadores
+https://www.aach.cl,CL,Santiago,gremio,Asociación de Aseguradores de Chile,
+https://www.cchc.cl,CL,Santiago,gremio,Cámara Chilena de la Construcción,Sedes regionales en Valparaíso y Concepción
+https://www.abif.cl,CL,Santiago,gremio,Asociación de Bancos,
+https://www.carey.cl,CL,Santiago,abogados,Carey,Estudio para validar el modelo legal
+https://www.supercias.gob.ec,EC,Guayaquil,regulador,Superintendencia de Compañías Valores y Seguros,
+https://www.biess.fin.ec,EC,Quito,banco,BIESS,
+https://www.mutualistapichincha.com,EC,Quito,banco,Mutualista Pichincha,
+https://www.ecija.com,EC,Quito,abogados,ECIJA GPA,
+# agregue aquí más sitios: una fila por empresa (las filas que empiezan con # se ignoran)
